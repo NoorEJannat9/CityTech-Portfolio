@@ -464,8 +464,8 @@ cd ../frontend && npm install
 
 ## Contact & Support
 
-Built by: **[Your Name / Your Company]**
-For issues related to this codebase, contact: **[your-email@example.com]**
+Built by: **[Noor E Jannat Neha]**
+For issues related to this codebase, contact: **[noorejannat19@gmail.com]**
 
 Client: **City Tech IT**
 Website: [https://www.citytechit.com](https://www.citytechit.com)
